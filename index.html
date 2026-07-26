@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STAND UP ($JERRI) — A Story. A Movement. A Legacy.</title>
+<meta name="description" content="STAND UP ($JERRI) — a cinematic comic universe about a 13-year-old who refuses to quit. If there is life, there's hope. Read the story before you see the chart.">
+<meta name="keywords" content="JERRI, STAND UP, $JERRI, comic universe, Web3 storytelling, pump.fun, resilience">
+<meta name="author" content="STAND UP ($JERRI)">
+
+<meta property="og:title" content="STAND UP ($JERRI) — A Story. A Movement. A Legacy.">
+<meta property="og:description" content="If there is life, there's hope. Read Chapter One before you see the chart.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="STAND UP ($JERRI)">
+<meta name="twitter:description" content="Not a token. A story you join.">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%23E8B94E%22>▲</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Anton&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ LOADER (cinematic shutter open) ============ -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-shutter shutter-top"></div>
+  <div class="loader-shutter shutter-bottom"></div>
+  <div class="loader-inner">
+    <span class="loader-mark">▲</span>
+    <p class="loader-word">STAND&nbsp;UP</p>
+    <p class="loader-line">chapter one is loading&hellip;</p>
+  </div>
+</div>
+
+<!-- ============ AMBIENT LAYERS ============ -->
+<div class="scene-grade" id="sceneGrade" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="vignette-fixed" aria-hidden="true"></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
+
+<!-- ============ CHAPTER RAIL ============ -->
+<nav class="chapter-rail" id="chapterRail" aria-label="Chapter navigation">
+  <a href="#hero" data-num="I" class="rail-dot"><span>Prologue</span></a>
+  <a href="#origin" data-num="II" class="rail-dot"><span>Why Jerri Exists</span></a>
+  <a href="#relate" data-num="III" class="rail-dot"><span>Why You Relate</span></a>
+  <a href="#mindset" data-num="IV" class="rail-dot"><span>The Mindset</span></a>
+  <a href="#timeline" data-num="V" class="rail-dot"><span>Chapters</span></a>
+  <a href="#dashboard" data-num="VI" class="rail-dot"><span>Token</span></a>
+  <a href="#community" data-num="VII" class="rail-dot"><span>Community</span></a>
+</nav>
+
+<!-- ============ NAV ============ -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-brand">
+      <span class="nav-mark">▲</span> STAND UP <span class="nav-ticker">$JERRI</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#origin">Origin</a>
+      <a href="#timeline">Chapters</a>
+      <a href="#dashboard">Token</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#community">Community</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#dashboard" class="btn btn-ghost magnetic">Contract</a>
+      <a href="#buy" class="btn btn-gold magnetic">Buy $JERRI</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO — PROLOGUE ============ -->
+  <section id="hero" class="hero scene" data-grade="12,10,8" data-chapter="I — Prologue">
+    <div class="hero-parallax" aria-hidden="true">
+      <div class="hero-layer hero-layer-back" data-speed="0.15"></div>
+      <div class="hero-layer hero-layer-lines" data-speed="0.3"></div>
+      <div class="hero-layer hero-layer-rays" data-speed="0.05"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow center split-reveal" data-delay="0">A CINEMATIC COMIC UNIVERSE</p>
+
+      <h1 class="hero-logo" aria-label="STAND UP">
+        <span class="letter-stagger" data-text="STAND UP"></span>
+      </h1>
+      <p class="hero-ticker split-reveal" data-delay="1">$JERRI</p>
+
+      <h2 class="hero-headline split-reveal" data-delay="2">
+        NOT JUST A TOKEN.<br>
+        <span class="gold-text">A STORY.</span> A MOVEMENT. A LEGACY.
+      </h2>
+
+      <p class="hero-sub split-reveal" data-delay="3">
+        Every chapter begins with one decision&hellip; <strong>STAND UP.</strong>
+      </p>
+
+      <div class="hero-actions split-reveal" data-delay="4">
+        <a href="#origin" class="btn btn-gold btn-lg magnetic">Read Chapter One</a>
+        <a href="#community" class="btn btn-outline btn-lg magnetic">Join The Movement</a>
+      </div>
+      <div class="hero-actions hero-actions-secondary split-reveal" data-delay="5">
+        <a href="#buy" id="buyPumpBtn" class="btn btn-ghost magnetic">Buy On Pump.fun</a>
+        <a href="#timeline" class="btn btn-ghost magnetic">Watch The Story</a>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span>SCROLL TO BEGIN</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <div class="page-turn" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,40 C 180,90 320,10 480,55 C 640,100 780,20 960,50 C 1140,80 1300,15 1440,45 L1440,120 L0,120 Z"></path></svg></div>
+
+  <!-- ============ WHY JERRI EXISTS ============ -->
+  <section id="origin" class="origin scene" data-grade="26,18,6" data-chapter="II — Why Jerri Exists">
+    <div class="halftone-layer" aria-hidden="true"></div>
+    <div class="section-inner narrow">
+      <p class="eyebrow center reveal">CHAPTER ONE</p>
+      <h2 class="section-title serif center reveal">WHY JERRI EXISTS</h2>
+
+      <div class="comic-page">
+
+        <p class="comic-lede reveal">Every great movement begins with a story that no one was paying attention to yet.</p>
+
+        <p class="comic-body reveal">This one isn&rsquo;t built to chase hype. It exists to hold up a mirror to every person who has ever been underestimated &mdash; laughed at, doubted, told to sit back down.</p>
+
+        <p class="comic-body reveal">JERRI is that person.</p>
+
+        <figure class="panel-card reveal">
+          <figcaption class="panel-tag">AGE 13</figcaption>
+          <p>At thirteen years old, JERRI dreams of changing his family&rsquo;s future &mdash; and, somewhere further down the road, inspiring people he&rsquo;s never met to believe in themselves too.</p>
+          <p>His greatest teacher was never money. <span class="gold-text">It was hardship.</span></p>
+        </figure>
+
+        <div class="beat-sequence reveal">
+          <span class="beat">He walks alone.</span>
+          <span class="beat">He falls.</span>
+          <span class="beat">He learns.</span>
+          <span class="beat beat-gold">He gets back up.</span>
+        </div>
+
+        <p class="comic-repeat reveal">Again.</p>
+        <p class="comic-repeat reveal">Again.</p>
+        <p class="comic-repeat gold-text reveal">Again.</p>
+
+        <blockquote class="hero-quote reveal">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          If there is life, there&rsquo;s hope.
+        </blockquote>
+
+        <p class="comic-body reveal">JERRI isn&rsquo;t a superhero. There&rsquo;s no radioactive spider, no cape, no chosen one prophecy.</p>
+        <p class="comic-body emphasis reveal">He&rsquo;s proof that ordinary people can do extraordinary things by simply refusing to give up.</p>
+
+        <p class="comic-body reveal">Every comic. Every chapter. Every panel of art. Every single holder who shows up &mdash; moves this story forward one page at a time.</p>
+
+        <p class="comic-body reveal">You&rsquo;re not just joining a project.</p>
+        <p class="comic-body emphasis reveal">You&rsquo;re joining a movement.</p>
+        <p class="comic-body reveal">You&rsquo;re choosing to&hellip;</p>
+
+        <p class="standup-stamp reveal">STAND UP.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-turn flip" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,40 C 180,90 320,10 480,55 C 640,100 780,20 960,50 C 1140,80 1300,15 1440,45 L1440,120 L0,120 Z"></path></svg></div>
+
+  <!-- ============ WHY PEOPLE RELATE (confession-booth crossfade) ============ -->
+  <section id="relate" class="relate scene" data-grade="4,4,6" data-chapter="III — Why You Relate">
+    <div class="relate-heartbeat" aria-hidden="true"></div>
+    <div class="relate-inner">
+      <div class="relate-stage" id="relateStage">
+        <p class="relate-question" data-order="1">Have you ever been underestimated?</p>
+        <p class="relate-question" data-order="2">Have you ever felt like giving up?</p>
+        <p class="relate-question" data-order="3">Have you ever failed?</p>
+        <p class="relate-question" data-order="4">Have you ever felt alone?</p>
+      </div>
+
+      <div class="relate-reveal" id="relateReveal">
+        <p class="relate-if">If you answered <span class="gold-text">yes</span>&hellip;</p>
+        <h2 class="relate-welcome">Welcome Home.</h2>
+        <p class="relate-sub">Welcome to STAND UP.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-turn" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,40 C 180,90 320,10 480,55 C 640,100 780,20 960,50 C 1140,80 1300,15 1440,45 L1440,120 L0,120 Z"></path></svg></div>
+
+  <!-- ============ ABOUT / MISSION ============ -->
+  <section id="about" class="about scene" data-grade="14,13,12" data-chapter="—">
+    <div class="section-inner two-col">
+      <div class="about-copy reveal">
+        <p class="eyebrow">WHY $JERRI</p>
+        <h2 class="section-title serif">MOST PROJECTS CHASE HYPE.</h2>
+        <p>JERRI is built around resilience instead &mdash; a story-driven universe told through comics, art, and the people who show up for it.</p>
+        <p>Every chapter expands the world. Every supporter becomes part of the journey, not just a line on a chart.</p>
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow">OUR MISSION</p>
+        <h2 class="section-title serif">MAKE RESILIENCE ICONIC.</h2>
+        <p>To make resilience one of the most recognized narratives in crypto &mdash; not through noise, but through storytelling, community, creativity, purpose, and consistency.</p>
+      </div>
+    </div>
+
+    <div class="section-inner">
+      <p class="eyebrow center reveal">THE DIFFERENCE</p>
+      <h2 class="section-title serif center reveal">WHY WE&rsquo;RE DIFFERENT</h2>
+      <div class="diff-grid">
+        <div class="diff-card reveal"><span class="diff-icon">📖</span><h3>Story Driven</h3><p>Every release moves a real narrative forward, not just a price chart.</p></div>
+        <div class="diff-card reveal"><span class="diff-icon">🤝</span><h3>Community First</h3><p>Holders shape the story &mdash; this universe grows with the people in it.</p></div>
+        <div class="diff-card reveal"><span class="diff-icon">🎨</span><h3>Comic Universe</h3><p>Original art and characters built for the long run, not a single launch day.</p></div>
+        <div class="diff-card reveal"><span class="diff-icon">📅</span><h3>Weekly Chapters</h3><p>New pages, new panels, new moments &mdash; consistently, not sporadically.</p></div>
+        <div class="diff-card reveal"><span class="diff-icon">🔥</span><h3>Resilience</h3><p>The core theme, in every chapter, every asset, every decision.</p></div>
+        <div class="diff-card reveal"><span class="diff-icon">🏛️</span><h3>Legacy</h3><p>Built to be remembered, not traded and forgotten.</p></div>
+        <div class="diff-card reveal"><span class="diff-icon">✨</span><h3>Premium Branding</h3><p>Cinematic, considered design &mdash; because the story deserves it.</p></div>
+        <div class="diff-card reveal"><span class="diff-icon">🧭</span><h3>Long-Term Vision</h3><p>Phases, not a one-day pump. This is a universe, not an event.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-turn flip" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,40 C 180,90 320,10 480,55 C 640,100 780,20 960,50 C 1140,80 1300,15 1440,45 L1440,120 L0,120 Z"></path></svg></div>
+
+  <!-- ============ THE JERRI MINDSET ============ -->
+  <section id="mindset" class="mindset scene" data-grade="20,4,4" data-chapter="IV — The Mindset">
+    <div class="mindset-panel reveal">
+      <p class="mindset-line">We don&rsquo;t chase hype.</p>
+      <p class="mindset-line gold-text">We build purpose.</p>
+      <p class="mindset-line">We don&rsquo;t fear failure.</p>
+      <p class="mindset-line">We learn. We rise.</p>
+      <p class="mindset-line gold-text">We stand together.</p>
+      <p class="mindset-quote">&ldquo;If there is life, there&rsquo;s hope.&rdquo;</p>
+    </div>
+  </section>
+
+  <div class="page-turn" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,40 C 180,90 320,10 480,55 C 640,100 780,20 960,50 C 1140,80 1300,15 1440,45 L1440,120 L0,120 Z"></path></svg></div>
+
+  <!-- ============ STORY TIMELINE ============ -->
+  <section id="timeline" class="timeline scene" data-grade="10,12,16" data-chapter="V — Chapters">
+    <div class="section-inner">
+      <p class="eyebrow center reveal">THE JOURNEY</p>
+      <h2 class="section-title serif center reveal">STORY TIMELINE</h2>
+
+      <div class="timeline-track">
+        <div class="tl-item reveal"><span class="tl-num">01</span><h3>The Boy</h3><p>A 13-year-old with nothing but a dream and a family counting on him.</p></div>
+        <div class="tl-item reveal"><span class="tl-num">02</span><h3>The Fall</h3><p>The world tests him early. He is doubted, dismissed, left behind.</p></div>
+        <div class="tl-item reveal"><span class="tl-num">03</span><h3>Hardship</h3><p>Hardship becomes his teacher. Every setback sharpens his resolve.</p></div>
+        <div class="tl-item reveal"><span class="tl-num">04</span><h3>Stand Up</h3><p>The decision that changes everything. He gets back up. Again.</p></div>
+        <div class="tl-item reveal"><span class="tl-num">05</span><h3>Hope</h3><p>&ldquo;If there is life, there&rsquo;s hope.&rdquo; The movement finds its voice.</p></div>
+        <div class="tl-item reveal"><span class="tl-num">06</span><h3>Legacy</h3><p>What began as one boy&rsquo;s story becomes everyone&rsquo;s movement.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-turn flip" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,40 C 180,90 320,10 480,55 C 640,100 780,20 960,50 C 1140,80 1300,15 1440,45 L1440,120 L0,120 Z"></path></svg></div>
+
+  <!-- ============ LIVE TOKEN DASHBOARD ============ -->
+  <section id="dashboard" class="dashboard scene" data-grade="8,8,10" data-chapter="VI — Token">
+    <div class="section-inner">
+      <p class="eyebrow center reveal">LIVE DATA</p>
+      <h2 class="section-title serif center reveal">TOKEN DASHBOARD</h2>
+      <p class="section-sub center reveal">Placeholders shown pre-launch. Structured to connect to public APIs (DexScreener / Birdeye) at launch &mdash; see <code>js/script.js</code>.</p>
+
+      <div class="dash-grid reveal">
+        <div class="dash-card" data-metric="price"><span class="dash-label">Price</span><span class="dash-value">$0.000000</span></div>
+        <div class="dash-card" data-metric="marketCap"><span class="dash-label">Market Cap</span><span class="dash-value">$&mdash;</span></div>
+        <div class="dash-card" data-metric="liquidity"><span class="dash-label">Liquidity</span><span class="dash-value">$&mdash;</span></div>
+        <div class="dash-card" data-metric="volume24h"><span class="dash-label">24H Volume</span><span class="dash-value">$&mdash;</span></div>
+        <div class="dash-card" data-metric="holders"><span class="dash-label">Holders</span><span class="dash-value">&mdash;</span></div>
+        <div class="dash-card" data-metric="network"><span class="dash-label">Network</span><span class="dash-value">Solana</span></div>
+        <div class="dash-card" data-metric="status"><span class="dash-label">Status</span><span class="dash-value status-pill">Pre-Launch</span></div>
+        <div class="dash-card" data-metric="supply"><span class="dash-label">Supply</span><span class="dash-value">1,000,000,000</span></div>
+      </div>
+
+      <div class="contract-bar reveal">
+        <span class="contract-label">Contract Address</span>
+        <code id="contractAddress" class="contract-value">Coming at launch</code>
+        <button id="copyContractBtn" class="btn btn-outline btn-sm magnetic">Copy Contract</button>
+        <a href="#" id="viewChartBtn" class="btn btn-outline btn-sm magnetic">View Chart</a>
+        <a href="#" id="buyPumpBtn2" class="btn btn-gold btn-sm magnetic" target="_blank" rel="noopener">Buy On Pump.fun</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-turn" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,40 C 180,90 320,10 480,55 C 640,100 780,20 960,50 C 1140,80 1300,15 1440,45 L1440,120 L0,120 Z"></path></svg></div>
+
+  <!-- ============ ROADMAP ============ -->
+  <section id="roadmap" class="roadmap scene" data-grade="12,10,14" data-chapter="—">
+    <div class="section-inner">
+      <p class="eyebrow center reveal">THE PLAN</p>
+      <h2 class="section-title serif center reveal">ROADMAP</h2>
+      <div class="roadmap-grid">
+        <div class="road-card reveal"><span class="road-phase">Phase 01</span><h3>Launch</h3><ul><li>Community building</li><li>Story begins</li><li>Pump.fun launch</li></ul></div>
+        <div class="road-card reveal"><span class="road-phase">Phase 02</span><h3>Momentum</h3><ul><li>Weekly comics</li><li>Marketing</li><li>Growth</li></ul></div>
+        <div class="road-card reveal"><span class="road-phase">Phase 03</span><h3>Expansion</h3><ul><li>Global expansion</li><li>Resilience narrative</li><li>Partnerships</li></ul></div>
+        <div class="road-card reveal"><span class="road-phase">Phase 04</span><h3>Legacy</h3><ul><li>Animation</li><li>Merchandise</li><li>Real world impact</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-turn flip" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,40 C 180,90 320,10 480,55 C 640,100 780,20 960,50 C 1140,80 1300,15 1440,45 L1440,120 L0,120 Z"></path></svg></div>
+
+  <!-- ============ COMMUNITY ============ -->
+  <section id="community" class="community scene" data-grade="16,12,4" data-chapter="VII — Community">
+    <div class="section-inner center">
+      <p class="eyebrow reveal">THE MOVEMENT</p>
+      <h2 class="section-title serif reveal">JOIN THE MOVEMENT</h2>
+      <p class="community-copy reveal">
+        This is a home for dreamers. Builders. Believers.<br>
+        People who refuse to quit. People who choose hope.<br>
+        People who&hellip; <span class="gold-text">STAND UP.</span>
+      </p>
+
+      <div class="social-row reveal">
+        <a href="https://x.com/Jerrikrypto01" target="_blank" rel="noopener" class="social-btn magnetic">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          X (Twitter)
+        </a>
+        <a href="https://t.me/Jerritoken" target="_blank" rel="noopener" class="social-btn magnetic">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21.94 3.36 18.6 20.24c-.25 1.1-.9 1.37-1.83.86l-5.06-3.73-2.44 2.35c-.27.27-.5.5-1.02.5l.36-5.16 9.39-8.49c.41-.36-.09-.56-.63-.2L6.03 12.9l-5.04-1.58c-1.1-.34-1.12-1.1.23-1.63L20.6 2.28c.91-.34 1.71.2 1.34 1.08z"/></svg>
+          Telegram
+        </a>
+        <a href="https://github.com/Jerrikrypto" target="_blank" rel="noopener" class="social-btn magnetic">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.08.78 2.17 0 1.56-.01 2.82-.01 3.2 0 .3.2.66.79.55A10.51 10.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg>
+          GitHub
+        </a>
+        <a href="#buy" id="pumpSocialBtn" class="social-btn social-btn-gold magnetic">
+          <span aria-hidden="true">◆</span> Pump.fun
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-turn" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,40 C 180,90 320,10 480,55 C 640,100 780,20 960,50 C 1140,80 1300,15 1440,45 L1440,120 L0,120 Z"></path></svg></div>
+
+  <!-- ============ TOKEN INFORMATION ============ -->
+  <section id="buy" class="token-info scene" data-grade="18,14,6" data-chapter="—">
+    <div class="section-inner">
+      <p class="eyebrow center reveal">TOKEN INFORMATION</p>
+      <h2 class="section-title serif center reveal">$JERRI AT A GLANCE</h2>
+
+      <div class="info-grid reveal">
+        <div class="info-card"><span class="info-label">Network</span><span class="info-value">Solana</span></div>
+        <div class="info-card"><span class="info-label">Chain</span><span class="info-value">SPL Token</span></div>
+        <div class="info-card"><span class="info-label">Supply</span><span class="info-value">1,000,000,000</span></div>
+        <div class="info-card"><span class="info-label">Tax</span><span class="info-value">0% / 0%</span></div>
+        <div class="info-card"><span class="info-label">Status</span><span class="info-value status-pill">Pre-Launch</span></div>
+        <div class="info-card info-card-wide">
+          <span class="info-label">Contract Address</span>
+          <code id="contractAddress2" class="info-value mono">Coming at launch</code>
+        </div>
+      </div>
+
+      <div class="info-actions reveal">
+        <button id="copyContractBtn2" class="btn btn-outline magnetic">Copy Contract</button>
+        <a href="#" id="viewChartBtn2" class="btn btn-outline magnetic">View Chart</a>
+        <a href="#" id="buyPumpBtn3" class="btn btn-gold btn-lg magnetic" target="_blank" rel="noopener">Buy On Pump.fun</a>
+      </div>
+      <p class="info-note reveal">Links go live at launch. Bookmark this page &mdash; the story continues here.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-mark">▲ STAND UP <span>$JERRI</span></p>
+    <p class="footer-quote">&ldquo;If there is life, there&rsquo;s hope.&rdquo;</p>
+    <div class="footer-links">
+      <a href="https://x.com/Jerrikrypto01" target="_blank" rel="noopener">X</a>
+      <a href="https://t.me/Jerritoken" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://github.com/Jerrikrypto" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 STAND UP ($JERRI). All Rights Reserved.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
